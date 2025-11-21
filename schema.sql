@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS apartments;
+CREATE TABLE apartments (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title TEXT NOT NULL,
+    price VARCHAR(255),
+    size VARCHAR(255),
+    address TEXT,
+    url VARCHAR(768) UNIQUE NOT NULL,
+    scraped_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
