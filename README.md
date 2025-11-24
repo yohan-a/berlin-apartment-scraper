@@ -134,4 +134,4 @@ You will receive JSON with fields like `title`, `price`, `size`, `address`, `url
 
 ## Author
 
-Yohan Amaratunga — CS Student, Berlin
+Yohan Amaratunga
